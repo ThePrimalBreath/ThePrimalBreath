@@ -10,7 +10,7 @@
 
 | Project | What it does | Status |
 |---|---|---|
-| [Primal Bootscript Manager](https://github.com/ThePrimalBreath/Primal-Bootscript-Manager) | Boot-script creation and management module for KernelSU Next, Magisk and APatch | Active, v1.0 (first release coming) |
+| [Primal Bootscript Manager](https://github.com/ThePrimalBreath/Primal-Bootscript-Manager) | Boot-script creation and management module for KernelSU, Magisk and APatch | Active, v1.0 (first release coming) |
 | [Dethbus boot animation](https://github.com/ThePrimalBreath/Dethbus-Bootanimation) | Custom `boot_animation.zip` with the Vancouver Dethbus logo | Repo created, files coming soon |
 
 
