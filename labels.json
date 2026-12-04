@@ -1,0 +1,12 @@
+[
+  { "name": "bug", "color": "d73a4a", "description": "Something is not working" },
+  { "name": "enhancement", "color": "a2eeef", "description": "New feature or improvement" },
+  { "name": "breaking-change", "color": "b60205", "description": "Changes that break compatibility" },
+  { "name": "dependencies", "color": "0366d6", "description": "Dependency updates" },
+  { "name": "documentation", "color": "0075ca", "description": "Docs only" },
+  { "name": "question", "color": "d876e3", "description": "Needs an answer, not a fix" },
+  { "name": "good first issue", "color": "7057ff", "description": "Good for newcomers" },
+  { "name": "triage", "color": "fbca04", "description": "Needs review" },
+  { "name": "wontfix", "color": "ffffff", "description": "Will not be worked on" },
+  { "name": "ignore-for-release", "color": "ededed", "description": "Leave out of generated release notes" }
+]
