@@ -10,7 +10,7 @@
 
 | Project | What it does | Status |
 |---|---|---|
-| Primal Bootscript Manager | Boot-script creation and managment module for KernelSU Next, Magisk and APatch | Repo coming soon |
+| Primal Bootscript Manager | Boot-script creation and management module for KernelSU Next, Magisk and APatch | Repo coming soon |
 | Dethbus boot animation | Custom `boot_animation.zip` with the Vancouver Dethbus logo | Repo coming soon |
 
 
