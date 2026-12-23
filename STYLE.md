@@ -1,6 +1,6 @@
 # House style
 
-One page that makes every repo match. The `github-repo-style` skill reads this file first; edit a choice here and new repos follow it. Everything below is a choice, not a GitHub rule, unless marked **(GitHub)**.
+One page that makes every repo match. The `github-flow` skill reads this file first; edit a choice here and new repos follow it. Everything below is a choice, not a GitHub rule, unless marked **(GitHub)**.
 
 ## Identity
 
