@@ -14,8 +14,8 @@ One page that makes every repo match. The `github-flow` skill reads this file fi
 
 ## README
 
-1. Centered title and bold one-line pitch
-2. One badge row, in this order: Release, Build, Downloads (modules and apps), License; style `flat-square`; 3-6 badges
+1. Header image as the title, then a bold one-line pitch
+2. One badge row, in this order: Release, Build, Downloads (modules and apps), License; style `flat-square` in the colours below; 3-6 badges
 3. One visual (screenshot or GIF)
 4. Features, Install, Usage, Limitations, Contributing, Credits, License
 5. Relative links for repo files, alt text on every image, alerts sparingly
@@ -37,9 +37,15 @@ One page that makes every repo match. The `github-flow` skill reads this file fi
 
 ## Visual
 
-- Logo files `assets/logo.png` and `assets/logo-dark.png`
-- Social preview 1280x640, same layout everywhere **(GitHub: under 1 MB)**
-- Tone: plain, direct, no hype, emoji rare
+The look is the **Primal Design System**, and it wins over anything else here on questions of style.
+
+- `assets/header.png` as the page title: black ground, the project's mark, its name in Morpheus, the four-colour strip
+- Badges: label `#1f092e`, value `#3f6e17`; the build badge keeps its own pass or fail colour
+- Rune divider at the foot of each page, in dark and light versions, beside plain English
+- `assets/social-preview.png`, 1280x640, same layout everywhere **(GitHub: under 1 MB)**
+- Real logos only; the Dethbus badge always sits on black
+- The Morpheus font file is never committed, because its licence doesn't allow it
+- Tone: plain words, sentence case, no hype, no emoji
 
 ## Quality gate
 
