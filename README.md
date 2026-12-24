@@ -22,7 +22,23 @@
     <td>
       <b><a href="https://github.com/ThePrimalBreath/Dethbus-Bootanimation">Dethbus boot animation</a></b><br>
       Custom Android boot animation with the Vancouver Dethbus logo<br>
-      <sub>First release coming</sub>
+      <a href="https://github.com/ThePrimalBreath/Dethbus-Bootanimation/releases/latest"><img src="https://img.shields.io/github/v/release/ThePrimalBreath/Dethbus-Bootanimation?style=flat-square&labelColor=1f092e&color=3f6e17" alt="Latest release"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="112" align="center"><a href="https://github.com/ThePrimalBreath/Auto-Wireless-ADB"><img src="assets/mark-seal.png" alt="Auto Wireless ADB mark" width="80"></a></td>
+    <td>
+      <b><a href="https://github.com/ThePrimalBreath/Auto-Wireless-ADB">Auto Wireless ADB</a></b><br>
+      Turns wireless debugging back on when your phone joins a Wi-Fi network you trust<br>
+      <a href="https://github.com/ThePrimalBreath/Auto-Wireless-ADB/releases/latest"><img src="https://img.shields.io/github/v/release/ThePrimalBreath/Auto-Wireless-ADB?style=flat-square&labelColor=1f092e&color=3f6e17" alt="Latest release"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="112" align="center"><a href="https://github.com/ThePrimalBreath/Phone-Drive"><img src="assets/mark-seal.png" alt="Phone Drive mark" width="80"></a></td>
+    <td>
+      <b><a href="https://github.com/ThePrimalBreath/Phone-Drive">Phone Drive</a></b><br>
+      Your Android phone as a normal drive letter in Windows<br>
+      <a href="https://github.com/ThePrimalBreath/Phone-Drive/releases/latest"><img src="https://img.shields.io/github/v/release/ThePrimalBreath/Phone-Drive?style=flat-square&labelColor=1f092e&color=3f6e17" alt="Latest release"></a>
     </td>
   </tr>
 </table>
